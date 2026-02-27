@@ -31,6 +31,7 @@ A full-stack web application for automated PCB quality inspection using deep lea
 - Missing Track
 - Short Circuit
 - Hole Misalignment
-- Good PCB
+- Good PCB's
+- Errors
 
 
