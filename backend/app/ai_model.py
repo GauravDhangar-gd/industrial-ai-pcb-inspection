@@ -2,9 +2,14 @@ import cv2
 import os
 from ultralytics import YOLO
 from .config import settings
-
+try:
+    model = YOLO("models/best.pt")
+    print("✅ Model loaded successfully")
+except Exception as e:
+    print(f"⚠️ Warning: Could not load model: {e}")
+    model = None
 # Load the trained model
-model = YOLO("models/best.pt")
+
 
 def draw_boxes(image_path, detections):
     """

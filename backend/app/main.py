@@ -5,6 +5,7 @@ import os
 from .routes import auth, inspection, dashboard, report
 from .database import engine, Base
 from .config import settings
+from .routes import user_settings
 
 # Create database tables
 Base.metadata.create_all(bind=engine)
@@ -29,6 +30,7 @@ app.include_router(auth.router)
 app.include_router(inspection.router)
 app.include_router(dashboard.router)
 app.include_router(report.router)
+app.include_router(user_settings.router)
 
 @app.get("/")
 def root():
