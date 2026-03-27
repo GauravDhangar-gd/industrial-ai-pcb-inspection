@@ -28,8 +28,8 @@ function App() {
                     <Route path="/dashboard" element={<Dashboard />} />
                     <Route path="/inspection" element={<Inspection />} />
                     <Route path="/history" element={<History />} />
-                    <Route path="/reports" element={<Reports />} />
                     <Route path="/settings" element={<Settings />} />
+                    <Route path="/reports" element={<Reports />} />
                     <Route path="/" element={<Navigate to="/dashboard" />} />
                   </Routes>
                 </div>
